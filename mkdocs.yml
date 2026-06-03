@@ -1,0 +1,34 @@
+site_name: Dependability Engineering Lab
+
+nav:
+  - Home: index.md
+  - Introduction: introduction.md
+  - Achievement: achievement.md
+  - Research: research.md
+  - Members: members.md
+  - Activity: activity.md
+
+markdown_extensions:
+  - attr_list
+
+theme:
+  name: material
+  # The language switcher requires the header to be visible
+  features:
+    # - navigation.instant 
+    - navigation.tabs
+    - navigation.sections
+  logo: assets/logo.png
+
+plugins:
+  - i18n:
+      docs_structure: folder
+      languages:
+        - locale: en
+          name: English
+          build: true
+        - locale: ja
+          name: 日本語
+          default: true
+          build: true
+      fallback_to_default: true
