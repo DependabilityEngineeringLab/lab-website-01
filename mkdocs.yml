@@ -10,6 +10,8 @@ nav:
 
 markdown_extensions:
   - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
 
 theme:
   name: material
@@ -18,7 +20,13 @@ theme:
     # - navigation.instant 
     - navigation.tabs
     - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
   logo: assets/logo.png
+  favicon: assets/favicon.png
 
 plugins:
   - i18n:
@@ -32,3 +40,10 @@ plugins:
           default: true
           build: true
       fallback_to_default: true
+
+extra:
+  homepage:
+    hero:
+      title: "Dependability Engineering Lab"
+      description: "信頼性工学の研究を紹介するサイト"
+      image: images/hero.jpg

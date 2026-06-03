@@ -17,13 +17,13 @@
 
 ## 学生
 
-### 博士課程
+### 博士後期課程
 
 - **加道 ちひろ (Chihiro Kado)** — D3
 - **Wang Zhiyao** — D2
 - **宮下 修治 (Shuji Miyashita)** — D1
 
-### 修士課程
+### 博士前期課程
 
 - **井垣 春澄 (Haruto Igaki)** — M2
 - **宇都宮 壮一 (Soichi Utsunomiya)** — M2
