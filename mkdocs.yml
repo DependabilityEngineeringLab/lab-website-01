@@ -10,9 +10,17 @@ nav:
 
 markdown_extensions:
   - attr_list
+  - admonition
   - pymdownx.details
   - pymdownx.superfences
-
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.emoji
+  - pymdownx.tasklist
+  - pymdownx.tilde
+  - pymdownx.mark
+  - pymdownx.arithmatex
+  
 theme:
   name: material
   # The language switcher requires the header to be visible
@@ -36,7 +44,7 @@ theme:
       accent: deep orange
       toggle:
         icon: material/weather-sunny
-        name: ダークモードに切り替え
+        name: Switch to dark mode
 
     # 🌙 ダークモード（背景が黒・ダークグレー）の設定
     - media: "(prefers-color-scheme: dark)"
@@ -45,7 +53,7 @@ theme:
       accent: deep orange
       toggle:
         icon: material/weather-night
-        name: ライトモードに切り替え
+        name: Switch to light mode
 
 plugins:
   - i18n:
