@@ -4,7 +4,8 @@
 
 ## 教員
 
-- **[土屋 達弘 (Tatsuhiro Tsuchiya)](https://tatsuhirotsuchiya.github.io/jp/)** — 教授
+- **[土屋 達弘 (Tatsuhiro Tsuchiya)](https://tatsuhirotsuchiya.github.io/jp/)** — 教授  
+    ![土屋達弘](../images/members/Tsuchiya100x100.jpg)
 - **[郭 秀景 (Xiujing Guo)](https://www.ist.osaka-u.ac.jp/japanese/researcher/detail.php?id=176)** — 助教
 
 ## 招へい研究員
